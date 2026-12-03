@@ -1,0 +1,7 @@
+parameter,value
+bottom_width_m,2.0
+side_slope_z,1.5
+channel_slope,0.0015
+manning_n,0.015
+canal_depth_m,1.5
+freeboard_m,0.3
